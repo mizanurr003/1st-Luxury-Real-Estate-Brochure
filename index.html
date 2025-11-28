@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Emerald Coast – North Shore | Exclusive Luxury Properties</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        secondary: '#d97706'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-inter {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.8) 0%, rgba(30, 58, 138, 0.4) 100%);
+        }
+    </style>
+</head>
+
+<body class="font-inter text-gray-900 bg-gray-50">
+    <!-- Agent Personalization Layer -->
+    <section class="relative min-h-screen parallax-bg" style="background-image: url('https://readdy.ai/api/search-image?query=luxury%20waterfront%20villa%20at%20sunset%20with%20elegant%20architecture%20reflecting%20in%20calm%20waters%2C%20dramatic%20golden%20hour%20lighting%2C%20sophisticated%20modern%20design%2C%20pristine%20tropical%20landscape%2C%20exclusive%20resort%20atmosphere%2C%20cinematic%20composition%2C%20high-end%20real%20estate%20photography%20style&width=1920&height=1080&seq=hero1&orientation=landscape');">
+        <div class="gradient-overlay absolute inset-0"></div>
+
+        <!-- Agent Contact Header -->
+        <div class="relative z-10 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-6 py-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center">
+                            <i class="ri-user-line text-gray-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-900">Sarah Mitchell</h3>
+                            <p class="text-sm text-gray-600">Luxury Real Estate Specialist</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-6 text-sm text-gray-600">
+                        <div class="flex items-center space-x-2">
+                            <i class="ri-phone-line"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="ri-mail-line"></i>
+                            <span>sarah@luxurycoast.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 flex items-center justify-center min-h-screen pt-20">
+            <div class="text-center text-white max-w-4xl mx-auto px-6">
+                <h1 class="font-playfair text-6xl md:text-7xl font-bold mb-6 leading-tight">The Emerald Coast</h1>
+                <p class="font-playfair text-2xl md:text-3xl mb-8 opacity-90">North Shore</p>
+                <p class="text-xl md:text-2xl mb-12 max-w-3xl mx-auto leading-relaxed opacity-85">
+                    A discreet sanctuary where world-class luxury meets unparalleled investment opportunity. Discover the most exclusive properties on the Caribbean's most coveted coastline.
+                </p>
+                <button class="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 !rounded-button text-lg font-medium transition-all duration-300 whitespace-nowrap">
+                    Explore Properties
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction & Location -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-8 text-gray-900">An Exclusive Haven</h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        The North Shore represents the pinnacle of Caribbean luxury living. This pristine coastline has attracted discerning investors and celebrities who value privacy, natural beauty, and exceptional returns.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                        With crystal-clear waters, untouched beaches, and a commitment to sustainable development, the Emerald Coast offers an investment opportunity that transcends traditional real estate.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="font-playfair text-2xl font-semibold mb-3">Pristine Waters</h3>
+                            <p class="text-gray-600">Crystal-clear Caribbean waters with year-round perfect conditions</p>
+                        </div>
+                        <div>
+                            <h3 class="font-playfair text-2xl font-semibold mb-3">Exclusive Access</h3>
+                            <p class="text-gray-600">Private beaches and amenities reserved for property owners</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=pristine%20Caribbean%20coastline%20with%20turquoise%20waters%20and%20white%20sand%20beaches%2C%20aerial%20view%20of%20luxury%20development%2C%20tropical%20paradise%20with%20lush%20vegetation%2C%20exclusive%20resort%20community%2C%20high-end%20real%20estate%20photography%2C%20serene%20and%20sophisticated%20atmosphere&width=800&height=600&seq=location1&orientation=landscape"
+                        alt="North Shore coastline" class="w-full h-96 object-cover object-top rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game-Changing Investment -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Game-Changing Investment</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Strategic developments by world-class investors are transforming the North Shore into the Caribbean's premier luxury destination.
+                </p>
+            </div>
+
+            <!-- Investment Map -->
+            <div class="bg-white rounded-3xl p-8 mb-16 shadow-xl">
+                <h3 class="font-playfair text-3xl font-bold mb-8 text-center">Strategic Investment Locations</h3>
+                <div class="relative h-96 bg-gray-100 rounded-2xl overflow-hidden">
+                    <img src="https://public.readdy.ai/gen_page/map_placeholder_1280x720.png" alt="North Shore investment map" class="w-full h-full object-cover object-center">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="bg-white/90 backdrop-blur-sm rounded-xl p-6 max-w-md text-center">
+                            <h4 class="font-playfair text-xl font-semibold mb-2">North Shore Investment Zone</h4>
+                            <p class="text-gray-700">Key developments transforming the coastline</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Investment Highlights -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-star-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4">The A-Rod Factor</h3>
+                    <p class="text-gray-700 mb-4">Celebrity endorsement driving unprecedented demand and value appreciation.</p>
+                    <div class="text-2xl font-bold text-secondary">+45%</div>
+                    <p class="text-sm text-gray-600">Value increase since announcement</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-building-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4">Playa Grande</h3>
+                    <p class="text-gray-700 mb-4">World-class resort development setting new standards for luxury hospitality.</p>
+                    <div class="text-2xl font-bold text-secondary">$2.5B</div>
+                    <p class="text-sm text-gray-600">Total development investment</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-ship-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4">Beach Club</h3>
+                    <p class="text-gray-700 mb-4">Exclusive member-only facilities elevating the entire coastal experience.</p>
+                    <div class="text-2xl font-bold text-secondary">Elite</div>
+                    <p class="text-sm text-gray-600">Membership by invitation only</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="ri-home-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4">Ani Villas</h3>
+                    <p class="text-gray-700 mb-4">Ultra-luxury private villas setting the benchmark for Caribbean living.</p>
+                    <div class="text-2xl font-bold text-secondary">$50M+</div>
+                    <p class="text-sm text-gray-600">Average villa value</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Anchor: World-Class Asset -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20waterfront%20villa%20with%20elegant%20Spanish%20colonial%20architecture%2C%20pristine%20infinity%20pool%20overlooking%20turquoise%20Caribbean%20waters%2C%20sophisticated%20outdoor%20living%20spaces%2C%20lush%20tropical%20landscaping%2C%20golden%20hour%20lighting%2C%20high-end%20real%20estate%20photography%2C%20exclusive%20resort%20atmosphere&width=800&height=600&seq=villa1&orientation=landscape"
+                        alt="Villa Flor de Cabrera" class="w-full h-96 object-cover object-top rounded-2xl shadow-2xl">
+                    <div class="absolute top-6 left-6 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
+                        <span class="text-sm font-semibold text-gray-900">Featured Property</span>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-8">Villa Flor de Cabrera</h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        The crown jewel of North Shore luxury living. This extraordinary estate represents the pinnacle of Caribbean sophistication, offering unparalleled privacy and world-class amenities.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <div class="text-3xl font-bold text-primary mb-2">12,000</div>
+                            <p class="text-gray-600">Square Feet</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <div class="text-3xl font-bold text-primary mb-2">8</div>
+                            <p class="text-gray-600">Bedrooms</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <div class="text-3xl font-bold text-primary mb-2">500ft</div>
+                            <p class="text-gray-600">Private Beach</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <div class="text-3xl font-bold text-primary mb-2">5</div>
+                            <p class="text-gray-600">Acres</p>
+                        </div>
+                    </div>
+
+                    <button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 !rounded-button text-lg font-medium transition-all duration-300 whitespace-nowrap">
+                        View Property Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Luxury & Natural Appeal -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Signature Luxury</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Every detail crafted to perfection, every amenity designed for the most discerning tastes.
+                </p>
+            </div>
+
+            <!-- Photo Gallery -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+                <div class="md:col-span-2 lg:col-span-2">
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20villa%20infinity%20pool%20with%20ocean%20views%2C%20elegant%20outdoor%20living%20space%20with%20sophisticated%20furniture%2C%20tropical%20paradise%20setting%2C%20golden%20hour%20lighting%2C%20high-end%20resort%20photography%2C%20pristine%20and%20exclusive%20atmosphere&width=800&height=500&seq=amenity1&orientation=landscape"
+                        alt="Infinity Pool" class="w-full h-80 object-cover object-top rounded-2xl shadow-lg">
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=elegant%20villa%20interior%20with%20sophisticated%20furnishings%2C%20luxury%20living%20room%20with%20ocean%20views%2C%20high-end%20design%20and%20finishes%2C%20natural%20lighting%2C%20exclusive%20resort%20style%20decor&width=400&height=320&seq=amenity2&orientation=portrait"
+                        alt="Interior Living" class="w-full h-80 object-cover object-top rounded-2xl shadow-lg">
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20villa%20master%20bedroom%20with%20ocean%20views%2C%20sophisticated%20interior%20design%2C%20high-end%20furnishings%2C%20natural%20lighting%2C%20exclusive%20resort%20atmosphere&width=400&height=320&seq=amenity3&orientation=portrait"
+                        alt="Master Suite" class="w-full h-64 object-cover object-top rounded-2xl shadow-lg">
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=private%20beach%20with%20pristine%20white%20sand%20and%20turquoise%20waters%2C%20luxury%20beachfront%20setting%2C%20exclusive%20resort%20atmosphere%2C%20tropical%20paradise%2C%20sophisticated%20coastal%20living&width=400&height=320&seq=amenity4&orientation=portrait"
+                        alt="Private Beach" class="w-full h-64 object-cover object-top rounded-2xl shadow-lg">
+                </div>
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=luxury%20villa%20outdoor%20dining%20area%20with%20ocean%20views%2C%20sophisticated%20al%20fresco%20dining%20setup%2C%20tropical%20paradise%20setting%2C%20high-end%20resort%20atmosphere&width=400&height=320&seq=amenity5&orientation=portrait"
+                        alt="Outdoor Dining" class="w-full h-64 object-cover object-top rounded-2xl shadow-lg">
+                </div>
+            </div>
+
+            <!-- Amenities Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-swimming-pool-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Infinity Pool</h3>
+                    <p class="text-gray-700">Stunning infinity pool with panoramic ocean views and integrated spa features.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-ship-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Private Marina</h3>
+                    <p class="text-gray-700">Deep-water dock accommodating yachts up to 120 feet with full services.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-restaurant-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Chef's Kitchen</h3>
+                    <p class="text-gray-700">Professional-grade kitchen with premium appliances and butler's pantry.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-movie-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Cinema Room</h3>
+                    <p class="text-gray-700">State-of-the-art home theater with premium sound and projection systems.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-fitness-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Fitness Center</h3>
+                    <p class="text-gray-700">Fully equipped gym with ocean views and adjacent wellness spa.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri-car-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Car Collection</h3>
+                    <p class="text-gray-700">Climate-controlled garage showcasing an impressive luxury vehicle collection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auction Details -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Exclusive Auction Opportunity</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    A rare opportunity to acquire this extraordinary estate through our exclusive auction process.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <!-- Auction Process -->
+                <div>
+                    <h3 class="font-playfair text-3xl font-bold mb-8">How It Works</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold">1</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-2">Registration & Qualification</h4>
+                                <p class="text-gray-700">Complete our confidential pre-qualification process to participate in the exclusive auction.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold">2</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-2">Private Viewing</h4>
+                                <p class="text-gray-700">Schedule an exclusive private tour of the property with our luxury specialists.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold">3</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-2">Sealed Bid Auction</h4>
+                                <p class="text-gray-700">Submit your confidential bid during the designated auction period.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center font-bold">4</div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-2">Award & Closing</h4>
+                                <p class="text-gray-700">Successful bidder proceeds to immediate closing with our legal team.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Auction Statistics -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="font-playfair text-2xl font-bold mb-6">Auction Details</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                            <span class="text-gray-700">Starting Bid</span>
+                            <span class="font-bold text-xl">$45,000,000</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                            <span class="text-gray-700">Auction Date</span>
+                            <span class="font-bold">December 15, 2025</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                            <span class="text-gray-700">Qualified Bidders</span>
+                            <span class="font-bold">12 Pre-Qualified</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="text-gray-700">Deposit Required</span>
+                            <span class="font-bold">$2,500,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Chart Container -->
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-4">Market Appreciation Trend</h4>
+                        <div id="auctionChart" class="h-64"></div>
+                    </div>
+
+                    <button class="w-full bg-secondary hover:bg-secondary/90 text-white px-8 py-4 !rounded-button text-lg font-medium transition-all duration-300 whitespace-nowrap mt-8">
+                        Register for Auction
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="py-24 bg-primary text-white">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Ready to Discover Paradise?</h2>
+            <p class="text-xl mb-12 opacity-90">
+                Contact our luxury specialists to schedule your private viewing and learn more about this extraordinary investment opportunity.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-primary hover:bg-gray-100 px-8 py-4 !rounded-button text-lg font-medium transition-all duration-300 whitespace-nowrap">
+                    Schedule Private Tour
+                </button>
+                <button class="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 !rounded-button text-lg font-medium transition-all duration-300 whitespace-nowrap">
+                    Download Brochure
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="font-playfair text-2xl font-bold mb-4">The Emerald Coast</h3>
+                    <p class="text-gray-400 mb-6">
+                        Exclusive luxury properties on the Caribbean's most coveted coastline.
+                    </p>
+                    <div class="flex space-x-4">
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center">
+                            <i class="ri-facebook-line text-gray-400"></i>
+                        </div>
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center">
+                            <i class="ri-instagram-line text-gray-400"></i>
+                        </div>
+                        <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center">
+                            <i class="ri-linkedin-line text-gray-400"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Contact Information</h4>
+                    <div class="space-y-3 text-gray-400">
+                        <div class="flex items-center space-x-3">
+                            <i class="ri-phone-line"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="ri-mail-line"></i>
+                            <span>info@emeraldcoast.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="ri-map-pin-line"></i>
+                            <span>North Shore, Caribbean</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <div class="space-y-3 text-gray-400">
+                        <div><a href="#" class="hover:text-white transition-colors">Properties</a></div>
+                        <div><a href="#" class="hover:text-white transition-colors">Investment Guide</a></div>
+                        <div><a href="#" class="hover:text-white transition-colors">Auction Details</a></div>
+                        <div><a href="#" class="hover:text-white transition-colors">Contact Agent</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 The Emerald Coast. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="chartScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const chartDom = document.getElementById('auctionChart');
+            const myChart = echarts.init(chartDom);
+
+            const option = {
+                animation: false,
+                grid: {
+                    top: 0,
+                    right: 0,
+                    bottom: 0,
+                    left: 0
+                },
+                xAxis: {
+                    type: 'category',
+                    data: ['2020', '2021', '2022', '2023', '2024', '2025'],
+                    axisLine: {
+                        show: false
+                    },
+                    axisTick: {
+                        show: false
+                    },
+                    axisLabel: {
+                        color: '#6b7280',
+                        fontSize: 12
+                    }
+                },
+                yAxis: {
+                    type: 'value',
+                    axisLine: {
+                        show: false
+                    },
+                    axisTick: {
+                        show: false
+                    },
+                    axisLabel: {
+                        show: false
+                    },
+                    splitLine: {
+                        show: false
+                    }
+                },
+                series: [{
+                    data: [32, 35, 38, 42, 47, 52],
+                    type: 'line',
+                    smooth: true,
+                    symbol: 'none',
+                    lineStyle: {
+                        color: 'rgba(87, 181, 231, 1)',
+                        width: 3
+                    },
+                    areaStyle: {
+                        color: {
+                            type: 'linear',
+                            x: 0,
+                            y: 0,
+                            x2: 0,
+                            y2: 1,
+                            colorStops: [{
+                                    offset: 0,
+                                    color: 'rgba(87, 181, 231, 0.1)'
+                                },
+                                {
+                                    offset: 1,
+                                    color: 'rgba(87, 181, 231, 0.01)'
+                                }
+                            ]
+                        }
+                    }
+                }],
+                tooltip: {
+                    trigger: 'axis',
+                    backgroundColor: 'rgba(255, 255, 255, 0.95)',
+                    borderColor: '#e5e7eb',
+                    textStyle: {
+                        color: '#1f2937'
+                    },
+                    formatter: function(params) {
+                        return `${params[0].name}: $${params[0].value}M`;
+                    }
+                }
+            };
+
+            myChart.setOption(option);
+        });
+    </script>
+
+    <script id="smoothScrollScript">
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const ripple = document.createElement('span');
+                    ripple.classList.add('ripple');
+                    this.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 600);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
